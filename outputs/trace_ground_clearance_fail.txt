@@ -1,0 +1,5 @@
+[TRIGGER] Input received: geometries/ground_clearance_fail.stl
+[VALIDATE] Loaded mesh: 12 faces, watertight=True
+[MEASURE] min_z = 0.080 m  [ASSUMPTION: world z=0 is the ground plane; no wheel-contact detection]
+[DECIDE] Rule R2 verdict: FAIL
+[ACTION] Report written to outputs/ground_clearance_fail_report.json

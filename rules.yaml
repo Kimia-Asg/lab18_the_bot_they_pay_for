@@ -1,0 +1,18 @@
+rules:
+  - id: R1
+    name: "Overall vehicle dimensions"
+    regulation: "EU Directive 96/53/EC"
+    limits:
+      width_m: 2.55
+      height_m: 4.0
+  - id: R2
+    name: "Ground clearance"
+    regulation: "Internal design rule (off-road classification reference, not an external mandate)"
+    limits:
+      min_clearance_m: 0.12
+  - id: R3
+    name: "Bumper height band"
+    regulation: "UNECE pedestrian-protection context (illustrative band, not verified against official published text)"
+    limits:
+      min_bumper_height_m: 0.40
+      max_bumper_height_m: 0.50

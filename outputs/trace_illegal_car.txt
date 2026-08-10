@@ -1,0 +1,6 @@
+[TRIGGER] Input received: geometries/illegal_car.stl
+[VALIDATE] Loaded mesh: 12 faces, watertight=True
+[NORMALIZE] Raw bounding-box extents: [np.float64(4.5), np.float64(2.755000114440918), np.float64(1.5)] | max extent <= 100 -> assuming meters already, no conversion
+[MEASURE] length=4.5m width=2.755m height=1.5m
+[DECIDE] Rule R1 verdict: FAIL (failed_fields: ['width_m'])
+[ACTION] Report written to outputs/illegal_car_report.json

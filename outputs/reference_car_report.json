@@ -1,0 +1,24 @@
+{
+  "input_file": "geometries/reference_car.stl",
+  "timestamp": "2026-08-06T22:36:32Z",
+  "unit_assumption": "max extent <= 100 -> assuming meters already, no conversion",
+  "measured_dimensions": {
+    "length_m": 4.5,
+    "width_m": 1.9,
+    "height_m": 1.5
+  },
+  "check": {
+    "rule_id": "R1",
+    "regulation": "EU Directive 96/53/EC",
+    "measured": {
+      "width_m": 1.9,
+      "height_m": 1.5
+    },
+    "limit": {
+      "width_m": 2.55,
+      "height_m": 4.0
+    },
+    "verdict": "PASS",
+    "failed_fields": []
+  }
+}

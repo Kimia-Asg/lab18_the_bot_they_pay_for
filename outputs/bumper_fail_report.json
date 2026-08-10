@@ -1,0 +1,21 @@
+{
+  "input_file": "geometries/bumper_fail.stl",
+  "timestamp": "2026-08-07T10:08:17Z",
+  "ground_plane_assumption": "world z=0 assumed to be pavement (reused from R2); input assumed to be the bumper component only",
+  "check": {
+    "rule_id": "R3",
+    "regulation": "UNECE pedestrian-protection context (illustrative band, not verified against official published text)",
+    "measured": {
+      "min_z_m": 0.3,
+      "max_z_m": 0.36
+    },
+    "limit": {
+      "min_bumper_height_m": 0.4,
+      "max_bumper_height_m": 0.5
+    },
+    "verdict": "FAIL",
+    "failed_fields": [
+      "min_bumper_height_m"
+    ]
+  }
+}

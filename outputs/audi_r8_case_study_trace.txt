@@ -1,0 +1,11 @@
+[TRIGGER] Input received: geometries/Audi_R8_2017.stl
+[VALIDATE] Loaded mesh: 814038 faces total, watertight=False
+[INSPECT] 3545 disconnected components found
+[FILTER] Excluded 3341 components as scenery (<=10 faces each, heuristic)
+[FILTER] 204 components kept as vehicle geometry
+[FILTER] Identified 4 wheel components (face-count heuristic, file-specific)
+[MEASURE-R1] Axis-corrected dimensions: length=4.415m width=2.038m height=1.241m [ASSUMPTION: axis remap X=width,Y=length,Z=height, determined by matching known real-world R8 dimensions -- not auto-detected]
+[MEASURE-R2] Underbody clearance (wheels excluded): 0.065m [ASSUMPTION: world z=0 is ground plane, same as check_r2.py; wheels excluded via file-specific heuristic]
+[DECIDE-R1] verdict: PASS
+[DECIDE-R2] verdict: FAIL
+[ACTION] Report written to outputs/audi_r8_case_study_report.json

@@ -1,0 +1,6 @@
+[TRIGGER] Input received: geometries/reference_car.stl
+[VALIDATE] Loaded mesh: 12 faces, watertight=True
+[NORMALIZE] Raw bounding-box extents: [np.float64(4.5), np.float64(1.899999976158142), np.float64(1.5)] | max extent <= 100 -> assuming meters already, no conversion
+[MEASURE] length=4.5m width=1.9m height=1.5m
+[DECIDE] Rule R1 verdict: PASS (failed_fields: none)
+[ACTION] Report written to outputs/reference_car_report.json

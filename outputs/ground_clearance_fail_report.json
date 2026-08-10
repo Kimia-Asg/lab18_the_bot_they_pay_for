@@ -1,0 +1,16 @@
+{
+  "input_file": "geometries/ground_clearance_fail.stl",
+  "timestamp": "2026-08-06T22:43:03Z",
+  "ground_plane_assumption": "world z=0 assumed to be pavement; no wheel-contact detection in this mesh",
+  "check": {
+    "rule_id": "R2",
+    "regulation": "Internal design rule (off-road classification reference, not an external mandate)",
+    "measured": {
+      "ground_clearance_m": 0.08
+    },
+    "limit": {
+      "min_clearance_m": 0.12
+    },
+    "verdict": "FAIL"
+  }
+}

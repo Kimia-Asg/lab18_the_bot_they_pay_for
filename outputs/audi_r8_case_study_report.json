@@ -1,0 +1,32 @@
+{
+  "input_file": "geometries/Audi_R8_2017.stl",
+  "timestamp": "2026-08-07T10:13:56Z",
+  "case_study_note": "Real downloaded mesh required manual scenery filtering and axis remapping -- see script docstring. NOT proof that check_r1.py/check_r2.py handle arbitrary real meshes unmodified.",
+  "raw_component_count": 3545,
+  "scenery_components_excluded": 3341,
+  "wheel_components_identified": 4,
+  "r1": {
+    "regulation": "EU Directive 96/53/EC",
+    "measured": {
+      "length_m": 4.415,
+      "width_m": 2.038,
+      "height_m": 1.241
+    },
+    "limit": {
+      "width_m": 2.55,
+      "height_m": 4.0
+    },
+    "verdict": "PASS"
+  },
+  "r2": {
+    "regulation": "Internal design rule (off-road classification reference, not an external mandate)",
+    "measured": {
+      "ground_clearance_m": 0.065
+    },
+    "limit": {
+      "min_clearance_m": 0.12
+    },
+    "verdict": "FAIL",
+    "note": "Real R8-class vehicles are known to have low ground clearance; this FAIL is plausible for the vehicle class, not necessarily evidence of a modeling error."
+  }
+}

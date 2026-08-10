@@ -1,0 +1,6 @@
+=== RUN 2: bumper_fail.stl (expect FAIL) ===
+[TRIGGER] Input received: geometries/bumper_fail.stl
+[VALIDATE] Loaded mesh: 12 faces, watertight=True
+[MEASURE] bumper z-band = [0.300, 0.360] m  [ASSUMPTION: world z=0 is the ground plane, reused from R2; input assumed to be the bumper component only]
+[DECIDE] Rule R3 verdict: FAIL (failed_fields: ['min_bumper_height_m'])
+[ACTION] Report written to outputs/bumper_fail_report.json

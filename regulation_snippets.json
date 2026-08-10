@@ -1,0 +1,20 @@
+{
+  "R1": {
+    "regulation": "EU Directive 96/53/EC",
+    "summary": "Sets maximum permitted external dimensions for road vehicles circulating within the EU, including overall vehicle width and height limits.",
+    "verified_verbatim": false,
+    "note": "Paraphrased summary for prompt context only. Not verified against the official published directive text -- do not treat this as a legal citation without checking the source."
+  },
+  "R2": {
+    "regulation": "Internal design rule (Onyx Dynamics)",
+    "summary": "Minimum ground clearance threshold used internally to flag vehicles that would not meet the off-road-capable classification convention referenced in early design docs.",
+    "verified_verbatim": false,
+    "note": "Internal rule, not an external regulatory citation. Ground-plane measurement also does not model wheel contact -- see project_plan.md risk assessment."
+  },
+  "R3": {
+    "regulation": "UNECE pedestrian-protection context",
+    "summary": "Illustrative permitted height band for the bumper's lower/upper leading edge, referenced from pedestrian-protection design conventions.",
+    "verified_verbatim": false,
+    "note": "Illustrative band, not verified against official UNECE published text -- do not treat this as a legal citation without checking the source."
+  }
+}
